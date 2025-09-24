@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+faiss-cpu
+numpy
+sentence-transformers
+pdfplumber
+scikit-learn
+sqlite-utils
+nltk

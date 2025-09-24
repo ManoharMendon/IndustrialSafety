@@ -1,0 +1,20 @@
+[
+  {
+    "id": "doc1",
+    "title": "Industrial Safety Handbook",
+    "url": "https://example.com/industrial-safety-handbook.pdf",
+    "file": "industrial-safety-handbook.pdf"
+  },
+  {
+    "id": "doc2",
+    "title": "Machine Guarding Guidelines",
+    "url": "https://example.com/machine-guarding.pdf",
+    "file": "machine-guarding.pdf"
+  },
+  {
+    "id": "doc3",
+    "title": "Chemical Handling Safety",
+    "url": "https://example.com/chemical-handling.pdf",
+    "file": "chemical-handling.pdf"
+  }
+]
